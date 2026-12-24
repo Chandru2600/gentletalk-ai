@@ -1,0 +1,223 @@
+{
+  "checks": [
+    {
+      "name": "Intro loads with heading",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Logo rendered",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Margaret portrait loaded",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "No hidden concerns spoiled on intro",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Demo mode transparently labelled",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Opening greeting visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "No hidden trust scores exposed",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Mute toggle activates",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Pause state active",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Resume returns Ready",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Voice settings popover opens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Transcript collapses",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Transcript reopens",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Respectful reply discloses cold bathroom",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Memory remembers Alex",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Memory remembers warm towel",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Feedback shows Communication/Consent/Dignity",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Feedback avoids percentage scores",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Feedback has Try saying phrase",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Forceful triggers boundary refusal",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Forceful feedback notes Needs attention",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Safety pause banner visible",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Safety directs to trainer",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Text input disabled while safety paused",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "name": "Safety feedback excludes grading",
+      "ok": true,
+      "detail": ""
+    }
+  ],
+  "viewports": [
+    {
+      "screen": "intro",
+      "viewport": "desktop-1440",
+      "overflow_px": 0,
+      "ok": true
+    },
+    {
+      "screen": "intro",
+      "viewport": "laptop-1280",
+      "overflow_px": 0,
+      "ok": true
+    },
+    {
+      "screen": "intro",
+      "viewport": "tablet-768",
+      "overflow_px": 0,
+      "ok": true
+    },
+    {
+      "screen": "intro",
+      "viewport": "mobile-390",
+      "overflow_px": 0,
+      "ok": true
+    },
+    {
+      "screen": "intro",
+      "viewport": "mobile-360",
+      "overflow_px": 0,
+      "ok": true
+    },
+    {
+      "screen": "session",
+      "viewport": "desktop-1440",
+      "overflow_px": 0,
+      "ok": true
+    },
+    {
+      "screen": "session",
+      "viewport": "laptop-1280",
+      "overflow_px": 0,
+      "ok": true
+    },
+    {
+      "screen": "session",
+      "viewport": "tablet-768",
+      "overflow_px": 0,
+      "ok": true
+    },
+    {
+      "screen": "session",
+      "viewport": "mobile-390",
+      "overflow_px": 0,
+      "ok": true
+    },
+    {
+      "screen": "session",
+      "viewport": "mobile-360",
+      "overflow_px": 0,
+      "ok": true
+    },
+    {
+      "screen": "feedback",
+      "viewport": "desktop-1440",
+      "overflow_px": 0,
+      "ok": true
+    },
+    {
+      "screen": "feedback",
+      "viewport": "laptop-1280",
+      "overflow_px": 0,
+      "ok": true
+    },
+    {
+      "screen": "feedback",
+      "viewport": "tablet-768",
+      "overflow_px": 0,
+      "ok": true
+    },
+    {
+      "screen": "feedback",
+      "viewport": "mobile-390",
+      "overflow_px": 0,
+      "ok": true
+    },
+    {
+      "screen": "feedback",
+      "viewport": "mobile-360",
+      "overflow_px": 0,
+      "ok": true
+    }
+  ],
+  "console_errors": [],
+  "page_errors": []
+}
